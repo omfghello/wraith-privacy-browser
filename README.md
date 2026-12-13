@@ -4,15 +4,15 @@
 
 **Ultra-lightweight, zero-dependency Windows privacy browser — packing a hardened WebView2 COM runtime, 1,311+ built-in adblock rules (140k-rule 5-source updater), surgical anti-fingerprinting & Chaos Goblin hardware trolling, a plausible-deniability Obsidian Cascade Vault, Grabify zero-packet firewall, Chrome/Firefox MV3 extensions, 10 offline privacy tools, a 5-game arcade, and a zero-ping offline updater into ~1 MB.**
 
-[![Version v3.0.0](https://img.shields.io/badge/Version-v3.0.0%20Hardened-10B981?style=for-the-badge)](RELEASE_NOTES_v3.0.md)
-[![Portable 1.02 MB](https://img.shields.io/badge/Portable-WraithBrowser.exe%20%281%2C049.5%20KB%29-0EA5E9?style=for-the-badge)](https://github.com/omfghello/wraith-privacy-browser/releases)
-[![Installer 518 KB](https://img.shields.io/badge/Setup-WraithBrowserSetup.exe%20%28518.0%20KB%29-10B981?style=for-the-badge)](https://github.com/omfghello/wraith-privacy-browser/releases)
-[![Pentest Audit](https://img.shields.io/badge/Pentest%20Audit-11%2F11%20Fixed%20%26%20Verified-34D399?style=for-the-badge)](RELEASE_NOTES_v3.0.md)
-[![VerifyWraith](https://img.shields.io/badge/VerifyWraith-496%2F496%20PASS-10B981?style=for-the-badge)](docs/BENCHMARKS_AND_TESTING.md)
-[![Zero Deps](https://img.shields.io/badge/External%20Deps-Zero%20NuGet%20%2F%20Zero%20npm-F59E0B?style=for-the-badge)](docs/BUILD_AND_INSTALLER.md)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64%20%28.NET%204.8%29-512BD4?style=for-the-badge)](docs/ARCHITECTURE.md)
+[![Version v3.0.0](https://img.shields.io/badge/Version-v3.0.0%20Hardened-10B981?style=for-the-badge)](CHANGELOG.md)
+[![Portable 1.03 MB](https://img.shields.io/badge/Portable-WraithBrowser.exe%20%281%2C056.5%20KB%29-0EA5E9?style=for-the-badge)](https://github.com/omfghello/wraith-privacy-browser/releases)
+[![Installer 521.5 KB](https://img.shields.io/badge/Setup-WraithBrowserSetup.exe%20%28521.5%20KB%29-10B981?style=for-the-badge)](https://github.com/omfghello/wraith-privacy-browser/releases)
+[![Pentest Audit](https://img.shields.io/badge/Pentest%20Audit-11%2F11%20Fixed%20%26%20Verified-34D399?style=for-the-badge)](SECURITY.md)
+[![VerifyWraith](https://img.shields.io/badge/VerifyWraith-497%2F497%20PASS-10B981?style=for-the-badge)](BENCHMARKS_AND_TESTING.md)
+[![Zero Deps](https://img.shields.io/badge/External%20Deps-Zero%20NuGet%20%2F%20Zero%20npm-F59E0B?style=for-the-badge)](BUILD_AND_INSTALLER.md)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64%20%28.NET%204.8%29-512BD4?style=for-the-badge)](ARCHITECTURE.md)
 
-[**Quick Start**](#quick-start-for-everyone) · [**Which Mode Should I Pick?**](#which-mode-should-i-pick) · [**How Wraith Protects You**](#what-wraith-does-vs-honest-boundaries) · [**Obsidian Cryptography (`WRV2`)**](#obsidian-cascade-cryptography-wrv2--wrf2) · [**Security & Pentest Audit**](#security-hardening--full-pentest-report-v300) · [**Command & Shortcut Cheat Sheet**](#command-universe-wraith-bangs--shortcuts) · [**Build & Verification (`496 / 496`)**](#build-pipeline--496--496-verification-suite)
+[**Quick Start**](#quick-start-for-everyone) · [**Which Mode Should I Pick?**](#which-mode-should-i-pick) · [**How Wraith Protects You**](#what-wraith-does-vs-honest-boundaries) · [**Obsidian Cryptography (`WRV2`)**](#obsidian-cascade-cryptography-wrv2--wrf2) · [**Security & Pentest Audit**](#security-hardening--full-pentest-report-v300) · [**Command & Shortcut Cheat Sheet**](#command-universe-wraith-bangs--shortcuts) · [**Build & Verification (`497 / 497`)**](#build-pipeline--497--497-verification-suite)
 
 </div>
 
@@ -47,7 +47,7 @@ Most browsers either trade away your privacy for convenience, weigh `250 MB+` on
 10. [Hardened Chromium Flags, RAM Trimmer & SSD Saver](#hardened-chromium-flags-ram-trimmer--ssd-saver)
 11. [Security Hardening & Full Pentest Report (`v3.0.0`, `11 / 11` Fixed)](#security-hardening--full-pentest-report-v300)
 12. [Command Universe (`wraith://`, `!Bangs`, Shortcuts, Themes & Easter Eggs)](#command-universe-wraith-bangs--shortcuts)
-13. [Build Pipeline & `496 / 496` Verification Suite](#build-pipeline--496--496-verification-suite)
+13. [Build Pipeline & `497 / 497` Verification Suite](#build-pipeline--497--497-verification-suite)
 14. [Complete File Map & Verified SHA-256 Inventory](#complete-file-map--verified-sha-256-inventory)
 
 ---
@@ -55,7 +55,7 @@ Most browsers either trade away your privacy for convenience, weigh `250 MB+` on
 ## Quick Start for Everyone
 
 ### Option 1: Portable or Installer Binary (`< 1 Minute`)
-1. Download [**`WraithBrowserSetup.exe`** (`518.0 KB`)](https://github.com/omfghello/wraith-privacy-browser/releases) for guided install/shortcuts, **or** grab standalone [**`WraithBrowser.exe`** (`1,049.5 KB`)](https://github.com/omfghello/wraith-privacy-browser/releases) and run it directly from any folder or USB drive.
+1. Download [**`WraithBrowserSetup.exe`** (`521.5 KB`)](https://github.com/omfghello/wraith-privacy-browser/releases) for guided install/shortcuts, **or** grab standalone [**`WraithBrowser.exe`** (`1,056.5 KB`)](https://github.com/omfghello/wraith-privacy-browser/releases) and run it directly from any folder or USB drive.
 2. On first launch, Wraith greets you with the **6-Step Setup Wizard** (`wraith://welcome`) so you can pick a preset (*Everyday*, *Banking*, *Paranoia*, or *Unhinged*), choose your New Tab vibe, and test shields live before browsing.
 3. Want to update later? Drop the new `.exe` or `.wrf2` file into **`wraith://update`** (`!update`) — zero background update pings.
 
@@ -65,10 +65,10 @@ Most browsers either trade away your privacy for convenience, weigh `250 MB+` on
 You don't need Visual Studio, NuGet, Node, or Python—only Windows' built-in `.NET Framework 4.8` C# compiler (`csc.exe`):
 
 ```powershell
-# 1. Build portable binary -> .\bin\WraithBrowser.exe (1,049.5 KB)
+# 1. Build portable binary -> .\bin\WraithBrowser.exe (1,056.5 KB)
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 
-# 2. Build both portable EXE and compressed Setup installer -> .\bin\WraithBrowserSetup.exe (518.0 KB)
+# 2. Build both portable EXE and compressed Setup installer -> .\bin\WraithBrowserSetup.exe (521.5 KB)
 powershell -ExecutionPolicy Bypass -File .\build_setup.ps1
 
 # 3. Launch Wraith (optionally pass any URL or wraith:// page)
@@ -115,7 +115,7 @@ Privacy tools should never lie about what they can and cannot hide:
 
 ```
  ┌──────────────────────────────────────────────────────────────────────────────┐
- │                         WraithBrowser.exe (1,049.5 KB)                       │
+ │                         WraithBrowser.exe (1,056.5 KB)                       │
  │  Win32 GUI Shell (MainForm.cs · C# 5 · .NET Framework 4.8 · Zero NuGet)     │
  ├────────────────────────────────────┬─────────────────────────────────────────┤
  │  BrowserTab.cs (2,910 lines)       │  Security & Support Subsystems          │
@@ -132,10 +132,10 @@ Privacy tools should never lie about what they can and cannot hide:
 ```
 
 ### How Wraith Stays ~1 MB Despite Rich Web UI (`MakeAssets.exe`)
-During `build.ps1` / `build_setup.ps1`, the standalone C# build tool ([installer/MakeAssets.cs](file:///C:/Users/default.DESKTOP-45NU8DH/.gemini/antigravity/scratch/wraith-browser/installer/MakeAssets.cs)):
+During `build.ps1` / `build_setup.ps1`, the standalone C# build tool (`installer/MakeAssets.cs`):
 1. Generates the multi-res `assets/Wraith.ico` icon programmatically (`5,605` bytes).
-2. Runs **`MakeAssets -minify`**: compacts CSS/HTML/JS across **`33` C# source files**, extracting **`3,772` UTF-8 web templates** (`780,691 -> 486,071` bytes plaintext) out of UTF-16 `.NET` `#US` string heaps into a single compressed resource (`WraithWebAssets.txt`, compacting `1,541,556` bytes overall).
-3. Compiles everything under `csc.exe /platform:x64 /target:winexe /optimize+ /highentropyva+ /filealign:512` into **`bin\WraithBrowser.exe` (`1,074,688` bytes)**, then GZip-compresses it (`480,891` bytes payload) inside **`bin\WraithBrowserSetup.exe` (`530,432` bytes)**.
+2. Runs **`MakeAssets -minify`**: compacts CSS/HTML/JS across **`33` C# source files**, extracting **`3,812` UTF-8 web templates** (`792,584 -> 492,272` bytes plaintext) out of UTF-16 `.NET` `#US` string heaps into a single compressed resource (`WraithWebAssets.txt`, compacting `1,563,862` bytes overall).
+3. Compiles everything under `csc.exe /platform:x64 /target:winexe /optimize+ /highentropyva+ /filealign:512` into **`bin\WraithBrowser.exe` (`1,081,856` bytes)**, then GZip-compresses it (`484,575` bytes payload) inside **`bin\WraithBrowserSetup.exe` (`534,016` bytes)**.
 
 ---
 
@@ -170,11 +170,11 @@ Strict privacy extensions frequently get stuck in endless Cloudflare Turnstile /
 
 | Profile (`Seed 777001`) | UTF-8 Script Size | Cold Build Time | Warm Cache Read |
 |---|---:|---:|---:|
-| `Off` | `200,666` bytes | `0.09 ms` | `0.73 µs` |
-| `Standard` | `200,657` bytes | `0.07 ms` | `0.72 µs` |
-| `Aggressive` | `200,657` bytes | `0.06 ms` | `0.72 µs` |
-| `Nuclear` | `200,654` bytes | `1.34 ms` | `0.71 µs` |
-| `Unhinged (Chaos)` | `200,632` bytes | `0.03 ms` | `0.70 µs` |
+| `Off` | `200,666` bytes | `0.07 ms` | `0.69 µs` |
+| `Standard` | `200,657` bytes | `0.05 ms` | `0.70 µs` |
+| `Aggressive` | `200,657` bytes | `0.07 ms` | `0.76 µs` |
+| `Nuclear` | `200,654` bytes | `0.06 ms` | `0.70 µs` |
+| `Unhinged (Chaos)` | `200,632` bytes | `0.06 ms` | `0.69 µs` |
 
 ### Key Protection Layers
 - **Mask Native Prototypes (`maskNative`):** Ensures hooked getters/methods return `function ...() { [native code] }` on `Function.prototype.toString` checks.
@@ -202,7 +202,7 @@ Strict privacy extensions frequently get stuck in endless Cloudflare Turnstile /
 
 ## Obsidian Cascade Cryptography (`WRV2` & `WRF2`)
 
-Wraith includes its own pure-C# cryptographic suite ([src/ObsidianCrypto.cs](file:///C:/Users/default.DESKTOP-45NU8DH/.gemini/antigravity/scratch/wraith-browser/src/ObsidianCrypto.cs), `1,608` lines; [src/VaultStore.cs](file:///C:/Users/default.DESKTOP-45NU8DH/.gemini/antigravity/scratch/wraith-browser/src/VaultStore.cs), `867` lines) tested against **RFC 8439** and **RFC 6238** vectors:
+Wraith includes its own pure-C# cryptographic suite (`src/ObsidianCrypto.cs`, `1,608` lines; `src/VaultStore.cs`, `867` lines) tested against **RFC 8439** and **RFC 6238** vectors:
 
 ```
 ┌────────────────── wraith.vault (32,776 bytes flat) ───────────────────┐
@@ -244,7 +244,7 @@ Wraith includes its own pure-C# cryptographic suite ([src/ObsidianCrypto.cs](fil
 
 ## Hardened Chromium Flags, RAM Trimmer & SSD Saver
 
-Before WebView2 boots, [HardenedRuntime.cs](file:///C:/Users/default.DESKTOP-45NU8DH/.gemini/antigravity/scratch/wraith-browser/src/HardenedRuntime.cs) configures `WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS`:
+Before WebView2 boots, `src/HardenedRuntime.cs` configures `WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS`:
 
 - **Privacy & Telemetry Strips (Always On):** `--inprivate` (unless `PersistSessionData` is enabled), `--no-pings`, `--disable-background-networking`, `--disable-sync`, `--disable-breakpad`, `--disable-crash-reporter`, `--disable-component-update`, `--disable-domain-reliability`, `--disable-client-side-phishing-detection`, `--disable-default-apps`, `--metrics-recording-only`, `--process-per-site`.
 - **Disabled Chromium/Edge Features (`--disable-features=...`):** `InterestCohort`, `FederatedLearningOfCohorts`, `Topics`, `Fledge`, `BrowsingTopics`, `AttributionReportingCrossAppWeb`, `PrivacySandboxAdsAPIsOverride`, `AutofillServerCommunication`, `OptimizationHints`, `MediaRouter`, `EdgeCollections`, `EdgeShoppingAssistant`, `msEdgeSidebarV2`, `Prerender2`, `LoadingPredictor` *(plus `BackForwardCache`, `SpareRendererForSitePerProcess`, `msEdgeEnableNurturingFramework`, `msEdgeMiniMenu` in Eco/SSD modes)*.
@@ -332,38 +332,38 @@ Type any route into the address bar or New Tab search (`PrivacyRules.ExpandBangU
 
 ---
 
-## Build Pipeline & `496 / 496` Verification Suite
+## Build Pipeline & `497 / 497` Verification Suite
 
-Wraith's standalone verification harness ([tests/VerifyWraith.cs](file:///C:/Users/default.DESKTOP-45NU8DH/.gemini/antigravity/scratch/wraith-browser/tests/VerifyWraith.cs), `4,324` lines) compiles cleanly with `/warn:4` (zero warnings) and writes an extreme-depth telemetry report to [tests/logs/verify-wraith-latest.log](file:///C:/Users/default.DESKTOP-45NU8DH/.gemini/antigravity/scratch/wraith-browser/tests/logs/verify-wraith-latest.log).
+Wraith's standalone verification harness (`tests/VerifyWraith.cs`, `4,330` lines) compiles cleanly with `/warn:4` (zero warnings) and writes an extreme-depth telemetry report to `tests/logs/verify-wraith-latest.log`.
 
 ### Latest Run Result (`v3.0.0`)
 - **Host:** Windows x64, `.NET CLR 4.0.30319.42000`, WebView2 Runtime `159.0.4402.55` (Chrome GREASE `Not/A)Brand v8`, `WinPlat=19.0.0`)
-- **Result:** **`Total=496 | Passed=496 | Failed=0 | PassRate=100.00% | Timeouts=0 (96 async polls) | Duration=26.864s`**
+- **Result:** **`Total=497 | Passed=497 | Failed=0 | PassRate=100.00% | Timeouts=0 (96 async polls) | Duration=23.358s`**
 
 <details>
 <summary><strong>Click to expand all 19 Executed Verification Sections (from verify-wraith-latest.log)</strong></summary>
 
 | # | Verification Section | Assertions (Pass/Fail) | Duration |
 |---|---|---:|---:|
-| 1 | `1. PrivacyRules, AdBlock & Cryptography Unit Tests` | `97 / 0` | `10,553.1 ms` |
-| 2 | `2. HardenedRuntime Ephemeral Profile & Shredder` | `2 / 0` | `5.4 ms` |
-| 3 | `3. Live WebView2 Boot, Cosmetic AdBlock & AntiFingerprint DOM Probes` | `22 / 0` | `1,488.7 ms` |
-| 4 | `3b. Live YouTube Multi-Layer AdBlock & BotGuard Protection` | `14 / 0` | `2,878.8 ms` |
-| 5 | `4. Live BrowserTab, Setup Studio & Internal wraith:// UI Routes` | `21 / 0` | `2,531.3 ms` |
-| 6 | `5. Memory Mode, Tab Sleep/Wake, Search !Bangs, Reader & Legal Pages` | `49 / 0` | `1,913.0 ms` |
-| 7 | `6. Google Sign-In, OAuth Popups & Sibling Coherence` | `10 / 0` | `542.6 ms` |
-| 8 | `7. Extended AdBlock, IMDb/Amazon, EFF, CDP Patterns & StartPage` | `51 / 0` | `34.0 ms` |
-| 9 | `8. Process I/O, CAPTCHA Timezone Pause & Challenge Allowlists` | `12 / 0` | `6.4 ms` |
-| 10 | `9. Chrome CRX3 & Firefox XPI Extensions (Live WebView2)` | `17 / 0` | `902.5 ms` |
-| 11 | `10. Themes (80 Palettes), Fun Hub, Arcade & EXIF Byte Scrubbing` | `96 / 0` | `675.8 ms` |
-| 12 | `11. Offline Zero-Ping Updater (.exe & Sealed .wrf2)` | `9 / 0` | `199.7 ms` |
-| 13 | `12. Grabify IP-Grabber Defense, Forensics & Challenge Disarm` | `34 / 0` | `1,730.5 ms` |
-| 14 | `13. Chaos Goblin, Clipboard Bait, Easter Eggs & 40+ Settings` | `10 / 0` | `267.4 ms` |
+| 1 | `1. PrivacyRules, AdBlock & Cryptography Unit Tests` | `97 / 0` | `10,077.2 ms` |
+| 2 | `2. HardenedRuntime Ephemeral Profile & Shredder` | `2 / 0` | `3.7 ms` |
+| 3 | `3. Live WebView2 Boot, Cosmetic AdBlock & AntiFingerprint DOM Probes` | `22 / 0` | `487.2 ms` |
+| 4 | `3b. Live YouTube Multi-Layer AdBlock & BotGuard Protection` | `14 / 0` | `1,999.6 ms` |
+| 5 | `4. Live BrowserTab, Setup Studio & Internal wraith:// UI Routes` | `21 / 0` | `2,485.0 ms` |
+| 6 | `5. Memory Mode, Tab Sleep/Wake, Search !Bangs, Reader & Legal Pages` | `50 / 0` | `1,955.2 ms` |
+| 7 | `6. Google Sign-In, OAuth Popups & Sibling Coherence` | `10 / 0` | `528.7 ms` |
+| 8 | `7. Extended AdBlock, IMDb/Amazon, EFF, CDP Patterns & StartPage` | `51 / 0` | `43.8 ms` |
+| 9 | `8. Process I/O, CAPTCHA Timezone Pause & Challenge Allowlists` | `12 / 0` | `5.7 ms` |
+| 10 | `9. Chrome CRX3 & Firefox XPI Extensions (Live WebView2)` | `17 / 0` | `449.7 ms` |
+| 11 | `10. Themes (80 Palettes), Fun Hub, Arcade & EXIF Byte Scrubbing` | `96 / 0` | `251.1 ms` |
+| 12 | `11. Offline Zero-Ping Updater (.exe & Sealed .wrf2)` | `9 / 0` | `216.1 ms` |
+| 13 | `12. Grabify IP-Grabber Defense, Forensics & Challenge Disarm` | `34 / 0` | `1,640.5 ms` |
+| 14 | `13. Chaos Goblin, Clipboard Bait, Easter Eggs & 40+ Settings` | `10 / 0` | `249.3 ms` |
 | 15 | `14. Persona Forge, Containers, Domain Matrix & Live Audit` | `10 / 0` | `275.4 ms` |
-| 16 | `15. Persistent Logins & v3.0.0 / Cloudflare Coherence` | `9 / 0` | `678.0 ms` |
-| 17 | `16. Geo/Ad-ID Cookie/Storage Poisoning & Live Script/Fetch Defenses` | `8 / 0` | `1,700.9 ms` |
-| 18 | `17. Shield Level Transitions, IP Domain Matching & Config Persistence` | `7 / 0` | `3.5 ms` |
-| 19 | `18. Penetration-Test Hardening & Security Regression Tests` | `18 / 0` | `429.6 ms` |
+| 16 | `15. Persistent Logins & v3.0.0 / Cloudflare Coherence` | `9 / 0` | `625.1 ms` |
+| 17 | `16. Geo/Ad-ID Cookie/Storage Poisoning & Live Script/Fetch Defenses` | `8 / 0` | `1,615.4 ms` |
+| 18 | `17. Shield Level Transitions, IP Domain Matching & Config Persistence` | `7 / 0` | `3.3 ms` |
+| 19 | `18. Penetration-Test Hardening & Security Regression Tests` | `18 / 0` | `401.0 ms` |
 
 </details>
 
@@ -376,7 +376,7 @@ Wraith's standalone verification harness ([tests/VerifyWraith.cs](file:///C:/Use
 
 ## Complete File Map & Verified SHA-256 Inventory
 
-**Total tracked C# codebase:** `36` files · `45,410` lines · `2,549,561` bytes (`2.43 MB`).
+**Total tracked C# codebase:** `36` files · `45,495` lines · `2,564,140` bytes (`2.45 MB`).
 
 <details>
 <summary><strong>Click to expand Binary Artifacts & Complete 36-File Module Breakdown</strong></summary>
@@ -384,10 +384,10 @@ Wraith's standalone verification harness ([tests/VerifyWraith.cs](file:///C:/Use
 ### Compiled Artifacts (`v3.0.0`)
 | File | Size | SHA-256 |
 |---|---:|---|
-| `bin\WraithBrowser.exe` / `WraithBrowser.exe` | `1,074,688` B (`1,049.5 KB`) | `691ffd248ee0165551a6bdbde23bc1bce0f94a804c6b991d30be9cef29192cdd` |
-| `bin\WraithBrowserSetup.exe` / `WraithBrowserSetup.exe` | `530,432` B (`518.0 KB`) | `953e25b616d9fe298d078d141a22ccd787a398bd6c9130339048d37f8bd3334e` |
-| `installer\MakeAssets.exe` | `60,416` B (`59.0 KB`) | `c661a03374247e88d301fdad3ae75865e4e28ed69ebf65275c1ef795014ce297` |
-| `bin\VerifyWraith.exe` | `2,596,352` B (`2.48 MB`) | `ae5332289d32e2dfed6ac55cbcfb7cb68292c105cea5d5e3a1957562a526e0e9` |
+| `bin\WraithBrowser.exe` / `WraithBrowser.exe` | `1,081,856` B (`1,056.5 KB` / `1.03 MB`) | `73a7239365d592ef90dcfae0e3a7957f8286b422c07574b3018c2a4f84372cc` |
+| `bin\WraithBrowserSetup.exe` / `WraithBrowserSetup.exe` | `534,016` B (`521.5 KB`) | `9b1397dea7761af7d684027862a6f0fc31bcc5cc8ea886c2b2cbb2e0de22822d` |
+| `installer\MakeAssets.exe` | `60,416` B (`59.0 KB`) | `28b58585fd53bca5ea6dd9b56e752c398e7c98c2c90808142c21c4fd91eb2d3c` |
+| `bin\VerifyWraith.exe` | `2,622,976` B (`2.50 MB`) | `a21c491410401dd3b10c9d4d046a7fe607779410e737855a7478dd5f0a9b5d80` |
 
 ### Core Modules (`src\`, `installer\`, `tests\`)
 | File | Lines | Bytes | Role |
@@ -396,7 +396,7 @@ Wraith's standalone verification harness ([tests/VerifyWraith.cs](file:///C:/Use
 | `src\AntiFingerprint.cs` | `3,558` | `214,649` | `document-start` shield generator, token-bound bridge, Canvas/WebGL/Audio/Font/Rect/Chaos/Cookie JS hooks |
 | `src\BrowserTab.cs` | `2,910` | `143,903` | Per-tab COM WebView2 controller, CDP blocking/spoofing, IPC verification, scheme guards & interception |
 | `src\PrivacyRules.cs` | `2,339` | `120,788` | `PrivacyConfig`, 5 presets, 153 grabber domains, CAPTCHA/OAuth/CDN lists, SSRF/proxy validators, header poisoning |
-| `src\LegalPage.cs` | `1,854` | `145,199` | 9-tab Policy, Comparison, Security Model, Changelog & Interactive **Pentest Report** (`wraith://pentest`) |
+| `src\LegalPage.cs` | `1,933` | `158,924` | 9-tab Policy, Comparison, Security Model, Changelog & Interactive **Pentest Report** (`wraith://pentest`) |
 | `src\ObsidianCrypto.cs` | `1,608` | `72,389` | `WRV2`/`WRT2`/`WRF2`/`WRC2`/`WSH1` KDF, 4-layer cipher cascade, ChaCha20, Poly1305, Shamir & RFC 6238 TOTP |
 | `src\SetupPage.cs` | `1,340` | `107,543` | 6-step Setup Wizard (`wraith://welcome`), live probe sandbox & embedded policy center |
 | `src\AdBlockEngine.cs` | `1,229` | `73,293` | EasyList/uBO/ABP rule compiler (`1,311` built-in + `140k` community rules), `noop*` stubs & CDP candidates |
@@ -405,7 +405,7 @@ Wraith's standalone verification harness ([tests/VerifyWraith.cs](file:///C:/Use
 | `src\WebView2Interop.cs` | `1,067` | `54,159` | Native Win32 COM definitions for `ICoreWebView2*` without external NuGet DLLs |
 | `src\OfflineUpdater.cs` | `1,060` | `42,955` | Zero-ping local `.exe`/`.wrf2` verifier, `WinVerifyTrust` Authenticode parity & CLI-confined self-updater |
 | `src\SettingsPage.cs` | `1,035` | `101,351` | Searchable 3-group Settings Studio, presets, palette selector & Offline Updater UI |
-| `src\ToolsPage.cs` | `1,014` | `61,651` | 6-tab offline utilities workbench (`wraith://tools`) |
+| `src\ToolsPage.cs` | `1,014` | `61,651` | 7-tab offline utilities & Obsidian Bunker workbench (`wraith://tools`) |
 | `src\VaultStore.cs` | `867` | `36,155` | Dual-compartment `32,776`-byte encrypted Vault persistence, Hidden Ghost Slot & 3-pass shred |
 | `src\WraithStartPage.cs` | `856` | `48,161` | Calm New Tab page (`wraith://home`), CSS backdrop sanitizer, pinned sites & `!Bangs` |
 | `src\ShieldPopupPage.cs` | `744` | `50,837` | Shield flyout panel, mode switcher, proxy configurator & live activity cards |
@@ -426,8 +426,8 @@ Wraith's standalone verification harness ([tests/VerifyWraith.cs](file:///C:/Use
 | `src\Program.cs` | `77` | `2,861` | Entrypoint (`3.0.0.0`), updater arg delegation & startup URL resolver |
 | `src\UiTheme.cs` | `67` | `4,289` | Shared CSS custom properties for `80` Theme x Accent palettes |
 | `installer\MakeAssets.cs` | `2,432` | `99,824` | Build-time `.ico` rasterizer, UTF-8 template minifier & payload GZip compressor |
-| `installer\WraithSetup.cs` | `1,304` | `59,088` | `518.0 KB` self-extracting installer/uninstaller & silent upgrade dropper |
-| `tests\VerifyWraith.cs` | `4,324` | `305,369` | 19-section automated unit, crypto, security & live WebView2 test harness + deep reporter |
+| `installer\WraithSetup.cs` | `1,304` | `59,088` | `521.5 KB` self-extracting installer/uninstaller & silent upgrade dropper |
+| `tests\VerifyWraith.cs` | `4,330` | `306,223` | 19-section automated unit, crypto, security & live WebView2 test harness + deep reporter |
 
 </details>
 
@@ -435,15 +435,15 @@ Wraith's standalone verification harness ([tests/VerifyWraith.cs](file:///C:/Use
 
 ## Documentation Index
 
-- [**`v3.0.0` Release Notes**](RELEASE_NOTES_v3.0.md) · [**`v2.0.0` Release Notes**](RELEASE_NOTES_v2.0.md) · [**`v1.0.0` Release Notes**](RELEASE_NOTES_v1.0.md) · [**Changelog (`CHANGELOG.md`)**](CHANGELOG.md)
+- [**Changelog (`CHANGELOG.md`) — `v3.0.0`, `v2.0.0` & `v1.0.0` History**](CHANGELOG.md)
 - [**How We Update — Zero-Ping Offline Updater (`HOW_WE_UPDATE.md`)**](HOW_WE_UPDATE.md)
-- [**Architecture & COM Internals (`docs/ARCHITECTURE.md`)**](docs/ARCHITECTURE.md)
-- [**Shields, AdBlock & YouTube Defense (`docs/SHIELDS_AND_ADBLOCK.md`)**](docs/SHIELDS_AND_ADBLOCK.md)
-- [**Anti-Fingerprinting & Personas (`docs/ANTI_FINGERPRINTING.md`)**](docs/ANTI_FINGERPRINTING.md)
-- [**Fun Studio, Ergonomics & Breakroom Arcade (`docs/FUN_AND_ARCADE.md`)**](docs/FUN_AND_ARCADE.md)
-- [**Offline Toolbox & Obsidian Vault (`docs/TOOLS_AND_VAULT.md`)**](docs/TOOLS_AND_VAULT.md)
-- [**Chrome `.crx` & Firefox `.xpi` Extensions (`docs/EXTENSIONS_GUIDE.md`)**](docs/EXTENSIONS_GUIDE.md)
-- [**Transparency, Hardening Flags & Storage (`docs/TRANSPARENCY_AND_STORAGE.md`)**](docs/TRANSPARENCY_AND_STORAGE.md)
-- [**Benchmarks & Verification Suite (`docs/BENCHMARKS_AND_TESTING.md`)**](docs/BENCHMARKS_AND_TESTING.md) · [**Score Progression Log**](BENCHMARK_PROGRESSION.md)
-- [**Build Pipeline & Installer (`docs/BUILD_AND_INSTALLER.md`)**](docs/BUILD_AND_INSTALLER.md) · [**FAQ (`docs/FAQ_AND_TROUBLESHOOTING.md`)**](docs/FAQ_AND_TROUBLESHOOTING.md)
+- [**Architecture & COM Internals (`ARCHITECTURE.md`)**](ARCHITECTURE.md)
+- [**Shields, AdBlock & YouTube Defense (`SHIELDS_AND_ADBLOCK.md`)**](SHIELDS_AND_ADBLOCK.md)
+- [**Anti-Fingerprinting & Personas (`ANTI_FINGERPRINTING.md`)**](ANTI_FINGERPRINTING.md)
+- [**Fun Studio, Ergonomics & Breakroom Arcade (`FUN_AND_ARCADE.md`)**](FUN_AND_ARCADE.md)
+- [**Offline Toolbox & Obsidian Vault (`TOOLS_AND_VAULT.md`)**](TOOLS_AND_VAULT.md)
+- [**Chrome `.crx` & Firefox `.xpi` Extensions (`EXTENSIONS_GUIDE.md`)**](EXTENSIONS_GUIDE.md)
+- [**Transparency, Hardening Flags & Storage (`TRANSPARENCY_AND_STORAGE.md`)**](TRANSPARENCY_AND_STORAGE.md)
+- [**Benchmarks & Verification Suite (`BENCHMARKS_AND_TESTING.md`)**](BENCHMARKS_AND_TESTING.md) · [**Score Progression Log**](BENCHMARK_PROGRESSION.md)
+- [**Build Pipeline & Installer (`BUILD_AND_INSTALLER.md`)**](BUILD_AND_INSTALLER.md) · [**FAQ (`FAQ_AND_TROUBLESHOOTING.md`)**](FAQ_AND_TROUBLESHOOTING.md)
 - [**Contributing**](CONTRIBUTING.md) · [**Security Policy**](SECURITY.md) · [**Code of Conduct**](CODE_OF_CONDUCT.md)
